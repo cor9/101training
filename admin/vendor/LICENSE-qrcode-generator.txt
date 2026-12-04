@@ -1,4 +1,0 @@
-qrcode-generator v2.0.4 (https://github.com/kazuhikoarase/qrcode-generator)
-Copyright (c) 2009 Kazuhiko Arase
-Licensed under the MIT License. Vendored unmodified (dist/qrcode.js) so QR codes are generated locally in the browser;
-no student link or token is ever sent to a third-party QR service.
