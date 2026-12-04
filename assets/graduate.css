@@ -68,7 +68,7 @@ header.site nav a:hover{color:var(--gold)}
 /* Industry */
 .disclaimer{background:rgba(241,196,15,.06);border:1px solid rgba(241,196,15,.3);border-radius:14px;padding:1.5rem 1.75rem;color:#fff;font-size:1rem}
 .director{display:grid;grid-template-columns:200px 1fr;gap:3rem;align-items:start;margin-top:5rem}
-.director img{width:200px;height:200px;object-fit:cover;border-radius:50%;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.director img{width:200px;height:200px;object-fit:cover;object-position:center 20%;border-radius:50%;box-shadow:0 10px 30px rgba(0,0,0,.5)}
 .director .role{color:var(--gold);text-transform:uppercase;letter-spacing:1px;font-weight:600;font-size:1rem;margin-bottom:1.25rem}
 /* Resume */
 table.resume{width:100%;border-collapse:collapse;margin:2rem 0;background:var(--bg-light);border-radius:12px;overflow:hidden}
