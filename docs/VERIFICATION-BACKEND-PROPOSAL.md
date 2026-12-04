@@ -1,3 +1,5 @@
+> **SUPERSEDED.** The approved implementation is documented in `docs/GRADUATE-CREDENTIALS.md`. This file is kept for history.
+
 # CA101 Credential Verification: Backend Proposal (needs approval)
 
 **Status:** Not implemented. `/verify` currently shows "Verification temporarily unavailable" and its form is disabled.

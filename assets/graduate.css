@@ -90,3 +90,18 @@ footer.site p{font-size:.9rem;color:#9a9aa0;margin-bottom:.5rem}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.btn,.pillar{transition:none}}
 @media (max-width:900px){.hero-grid,.director{grid-template-columns:1fr}.pillars{grid-template-columns:1fr}.standard{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.seal{order:-1}.director{justify-items:center;text-align:center}}
 @media (max-width:560px){section{padding:4rem 0}.stats{grid-template-columns:1fr}.btn-group{flex-direction:column}.btn-group .btn{width:100%}header.site nav{display:none}}
+/* verify + admin shared helpers (no inline styles: pages ship a strict CSP) */
+.page-top{padding-top:10rem;min-height:100vh}
+.title-lg{font-size:clamp(2.2rem,5vw,3.4rem)}
+.fineprint{font-size:.9rem;margin-top:1rem}
+.mt-2{margin-top:2rem}
+.result{border:1px solid rgba(241,196,15,.4);border-radius:16px;padding:2rem;background:linear-gradient(135deg,rgba(241,196,15,.08),rgba(241,196,15,.02))}
+.result .seal-sm{width:120px;height:120px;display:block;margin:0 auto 1.25rem}
+.result h2{text-align:center;color:var(--gold)}
+.result dl{display:grid;grid-template-columns:max-content 1fr;gap:.6rem 1.5rem;margin:1.5rem 0 0}
+.result dt{color:#9a9aa0}.result dd{color:#fff;margin:0}
+.result.bad{border-color:rgba(231,76,60,.6);background:rgba(231,76,60,.06)}
+.result.bad h2{color:#ff8a7d}
+.status.ok{border-color:var(--teal);color:var(--teal)}
+.hidden{display:none!important}
+.brand-logo{height:44px;width:auto;vertical-align:middle;margin-right:.6rem}
