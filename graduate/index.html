@@ -183,8 +183,8 @@
       <div class="container narrow center reveal">
         <span class="eyebrow">Questions from Industry Professionals</span>
         <h2 id="h-contact">Questions About the Credential?</h2>
-        <p>Agents, managers, casting directors and other industry professionals with questions about the CA101 Certified Graduate designation, or about a specific actor's training, are welcome to contact Child Actor 101 directly.</p>
-        <p><a class="btn btn-outline" href="https://childactor101.com/contact">Contact Child Actor 101</a></p>
+        <p>Agents, managers, casting directors and other industry professionals with questions about the CA101 Certified Graduate designation, or about a specific actor's training, are welcome to contact the Program Director directly.</p>
+        <p><a class="btn btn-outline" href="mailto:corey@childactor101.com?subject=CA101%20Graduate%20Credential%20Inquiry">Contact the Program Director</a></p>
       </div>
     </section>
   </main>
@@ -203,9 +203,10 @@
       var text='Class Type\tInstructor\tSchool / Studio\nTV/Film Training (30 Weeks)\tCorey Ralston\tCA101 Certified Graduate';
       var msg=document.getElementById('copied');
       function done(ok){msg.textContent=ok?'Copied.':'Copy failed. Please select the table and copy manually.';setTimeout(function(){msg.textContent=''},3000)}
+      function legacy(){var t=document.createElement('textarea');t.value=text;t.setAttribute('readonly','');t.style.position='fixed';t.style.top='0';t.style.left='0';t.style.opacity='0';document.body.appendChild(t);t.focus();t.select();t.setSelectionRange(0,text.length);var ok=false;try{ok=document.execCommand('copy')}catch(e){}document.body.removeChild(t);return ok}
       document.getElementById('copyBtn').addEventListener('click',function(){
-        if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(function(){done(true)},function(){done(false)})}
-        else{var t=document.createElement('textarea');t.value=text;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}document.body.removeChild(t);done(ok)}
+        if(navigator.clipboard&&navigator.clipboard.writeText&&window.isSecureContext){navigator.clipboard.writeText(text).then(function(){done(true)},function(){done(legacy())})}
+        else{done(legacy())}
       });
     })();
   </script>
